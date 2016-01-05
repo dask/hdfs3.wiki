@@ -3,11 +3,11 @@ Python on HDFS problems to solve:
 * Native HDFS 
   * ~~Decide on a route forward (cython, **ctypes**, c extension API)~~
   * ~~Move repo to Blaze github org~~
-  * Make a libhdfs3 conda package (https://github.com/blaze/libhdfs3-ctypes/issues/7)
+  * Make a libhdfs3 conda package (https://github.com/blaze/hdfs3/issues/7)
     * Reduce code base?
-  * How do we test the python package? (https://github.com/blaze/libhdfs3-ctypes/issues/4)
+  * How do we test the python package? (https://github.com/blaze/hdfs3/issues/4)
     * Daniel’s code has a nice docker setup
-  * Verify kerberos works well (https://github.com/blaze/libhdfs3-ctypes/issues/9)
+  * Verify kerberos works well (https://github.com/blaze/hdfs3/issues/9)
   * What remains to be done on the python source?
     * full libhdfs3 coverage
     * safeguards?
