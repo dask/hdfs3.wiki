@@ -3,8 +3,8 @@ Python on HDFS problems to solve:
 * Native HDFS 
   * ~~Decide on a route forward (cython, **ctypes**, c extension API)~~
   * ~~Move repo to Blaze github org~~
-  * Make a libhdfs3 conda package (https://github.com/blaze/hdfs3/issues/7)
-    * Reduce code base?
+  * ~~Make a libhdfs3 conda package (https://github.com/blaze/hdfs3/issues/7)~~
+    * ~~Reduce code base?~~
   * ~~How do we test the python package?~~
     * ~~Daniel’s code has a nice docker setup~~
   * Verify kerberos works well (https://github.com/blaze/hdfs3/issues/9)
@@ -14,9 +14,3 @@ Python on HDFS problems to solve:
     * split external API from wrapping
   * Small amount of documentation
   * Clean up and expose internal functions (docstrings, type checking, etc.)
-* Deployment
-  * What is the status on YARN, how can others help?
-* Distributed + HDFS
-  * Need function: HDFS location -> Futures of bytes
-  * Playtest/fix dask+distributed
-  * Add convenience functions for common formats (json/avro/csv/…)
