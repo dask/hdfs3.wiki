@@ -38,6 +38,14 @@ To make use of the local `hdfs-client.xml` configuration settings, unset the `LI
 $ unset LIBHDFS3_CONF
 ```
 
+Note:
+
+You might also be able to use these settings rather than the above two steps.
+
+```
+pars={'hadoop.security.authentication': 'kerberos'}
+```
+
 Now, you can authenticate and use `hdfs3` within the Kerberized HDFS:
 
 ```
@@ -65,10 +73,4 @@ Valid starting       Expires              Service principal
 	renew until 01/21/2016 06:08:47
 01/14/2016 06:08:57  01/14/2016 16:08:49  nn/ip-172-31-63-222.ec2.internal@CONTINUUM
 	renew until 01/21/2016 06:08:47
-```
-
-Note:
-
-```
-pars={'hadoop.security.authentication': 'kerberos'}
 ```
