@@ -66,3 +66,9 @@ Valid starting       Expires              Service principal
 01/14/2016 06:08:57  01/14/2016 16:08:49  nn/ip-172-31-63-222.ec2.internal@CONTINUUM
 	renew until 01/21/2016 06:08:47
 ```
+
+Note:
+
+```
+pars={'hadoop.security.authentication': 'kerberos'}
+```
